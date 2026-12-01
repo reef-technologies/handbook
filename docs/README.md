@@ -554,9 +554,20 @@ Whenever you're taking some days off, it's important to let other team members k
 ### 7.4 Client and project specific documentation
 
 You won't find any client-specific documentation in this handbook.
-In general, we try to keep the client-specific documentation in the client's repository.
-The basic idea is that if a client decides to switch to another vendor, they should have all the documentation they need to do so.
-To reduce bus-factor, we keep references to these repositories along with whom to contact to get access etc in <https://github.com/reef-technologies/internal-handbook> . This repository should be first thing you look at when you are assigned to new project.
+We keep plans, roadmaps, designs, traces of brainstorming sessions in our Notion instance.
+
+To allow for resources to actually be discovered by our team members, we maintain an inventory of:
+
+1. repositories
+2. VMs or autoscaling groups
+3. sentry projects and other observability-related entities
+4. time tracking projects
+
+in our Notion.
+Keeping it up to date is important for the sake of project awareness, hints to coding agents (which sentry project means which repo?)
+and as a task list in case of security vulnerabilities (we have a list of repos/VMs to be patched/updates at the ready).
+Keeping it up to date is made straightforward by automations that notify us when new items in the inventory have been discovered and are not assigned to projects (high level projects, not github repos).
+So create anything you need, in case of some missing paper work your team leader will either fix it or ask you how to categorize something exactly.
 
 ## 8. Tools
 
