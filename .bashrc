@@ -153,5 +153,5 @@ printf "\e[?2004l"
 
 PROMPT_COMMAND="history -a;history -c;history -r;$PROMPT_COMMAND"
 
-eval `keychain --eval id_ed25519`
+eval `keychain --eval id_mldsa44_ed25519`
 eval "$(direnv hook bash)"
