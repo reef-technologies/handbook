@@ -119,6 +119,22 @@ Q: Do I still need to set up service-specific 2FA if I use Google SSO?
 A: No.
 Google SSO (with 2FA enabled on your Google account) already covers this, as long as password-based login is disabled.
 
+### Password manager
+
+We use a password manager for company-wide passwords for shared accounts, admin passwords on servers, etc.
+You can find this password manager at [vault.reef.pl](http://vault.reef.pl/) and you can (and should) sign up as soon as you have access to your company e-mail.
+This password manager can be used for personal passwords as well as passwords that are shared between multiple people.
+Full details as well as a user guide can be found on in our internal documentation in [Notion](https://www.notion.so/415b63b4ef1e8059a40fda1b60b0fe45).
+
+> ⚠️ Do not lose your master password.
+> While there are backups of the encrypted archive, only you are able to decrypt your personal passwords as well as passwords in groups in which you are the only member.
+
+#### Sending passwords to others
+
+Passwords and other credentials should never be sent via cleartext, e.g. Slack messages.
+They should either be saved in the password manager or, if they are temporary credentials that don’t make sense to save or the intended recipient is not an employee at Reef, they can be sent securely to someone else via the “Send” function in the password manager.
+See the user guide for more details.
+
 ### LLMs
 
 Most clients explicitly agreed to the use of LLMs.
