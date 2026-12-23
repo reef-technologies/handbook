@@ -42,7 +42,7 @@ So, when you're on a call with someone, what should you track?
    track that task (this applies to everybody involved)
 2. you're having a discussion/design session about some project in general?
    track "**General discussions, planning, other non-task work"** of that project.
-3. you're having a discussion with somebody about something very general?
+3. you're having a discussion with somebody about something very general, which doesn't obviouisly belong to any particular project?
    track something in the "Communication" project
 4. it's a daily/planning meeting - track the task for that type of meeting.
    If you cannot find it, ask somebody or create it (fix as you go!).
